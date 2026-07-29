@@ -35,3 +35,4 @@ Simple Interest = (10000 × 5 × 5) / 100 = ₹2,500
 [Your Name]
 Fixed a typo in the README
 Bug fix: Updated variable names
+Bug fix: Updated variable names
