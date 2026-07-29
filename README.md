@@ -1,4 +1,4 @@
-# Simple Interest Calculator
+# Simple Interest Calculator - New Fixed Version
 
 A simple command-line tool to calculate simple interest.
 
